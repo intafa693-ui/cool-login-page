@@ -1,0 +1,124 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+.sign-in{
+    height: 400px;
+    width: 400px;
+    background-color:rgba(0, 0, 0, 0.9);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 20px;
+    box-shadow:  4px 4px 10px 9px rgb(6, 143, 143,77);
+   
+    
+}
+h2{
+    font-size: 2rem;
+    font-weight: bold;
+    padding: 10px;
+}
+.username input{
+    padding: 15px;
+    width: 250px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 3px solid white;
+}
+.username label{
+    position: absolute;
+    top: 33%;
+    left: 42%;
+    font-weight: bold;
+    font-size: 1.3rem;
+    transition: all .2s linear;
+}
+
+
+.email input{
+    padding: 15px;
+    width: 250px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 3px solid white;
+}
+.email label{
+    position: absolute;
+    top: 43%;
+    left: 42%;
+    font-weight: bold;
+    font-size: 1.3rem;
+    transition: all .2s linear;
+}
+.password input{
+    padding: 15px;
+    width: 250px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 3px solid white;
+}
+.password label{
+    position: absolute;
+    left: 42%;
+    top: 53%;
+    font-weight: bold;
+    font-size: 1.3rem;
+    transition: all .2s;
+}
+.cheak-box input{
+    position: relative;
+    right: 150px;
+    top: 30px;
+    height: 20px;
+    width: 20px;
+}
+p{
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding-bottom: 10px;
+}
+button{
+    height: 40px;
+    width: 150px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    background-color: aqua;
+    cursor: pointer;
+}
+a{
+    text-decoration: none;
+    font-size: 1.3rem;
+    color:aqua;
+}
+.username input:focus~label{
+    top: 37%;
+}
+.email> input:focus~label{
+   top: 47%;
+}
+.password> input:focus~label{
+    top:57%;
+}
+
+@media only screen and (max-width:430px){
+    body{
+        height: 50vh;
+    }
+}
